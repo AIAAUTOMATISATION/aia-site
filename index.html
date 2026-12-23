@@ -2,9 +2,9 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AIA Automatisation | Automatisation IA pour coachs, freelances, agences (Lille, Hauts-de-France)</title>
-    <meta name="description" content="Automatisation IA sur-mesure pour coachs sportifs, freelances service, agences et PME. Récupérez 8 à 15h/semaine sur l'admin invisible. Calcul ROI gratuit en 90 secondes.">
+    <meta name="description" content="Automatisation IA sur-mesure pour coachs sportifs, freelances service, agences et PME. Récupérez du temps sur l'admin invisible.">
     <meta name="keywords" content="automatisation coach sportif, automatisation freelance, automatisation agence, automatisation PME, gain de temps, workflow n8n, IA admin, automatisation Lille, Hauts-de-France, consulting automatisation">
     <meta name="author" content="AIA Automatisation">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -13,9 +13,8 @@
     <meta name="geo.placename" content="Bailleul, Lille, Hauts-de-France">
     <meta name="geo.position" content="50.7333;2.7333">
     <meta name="ICBM" content="50.7333, 2.7333">
-    <link rel="canonical" href="https://aia-automatisation.fr">
     <meta property="og:title" content="AIA Automatisation | Automatisation IA sur-mesure">
-    <meta property="og:description" content="Gagnez 10h+ par semaine. Audit gratuit en 60 secondes.">
+    <meta property="og:description" content="Éliminez la répétition. Reprenez le contrôle.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://aia-automatisation.fr">
     <meta property="og:image" content="https://aia-automatisation.fr/og-image.png">
@@ -23,14 +22,18 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="AIA Automatisation | Automatisation IA sur-mesure">
-    <meta name="twitter:description" content="Gagnez 10h+ par semaine. Audit gratuit en 60 secondes.">
+    <meta name="twitter:description" content="Éliminez la répétition. Reprenez le contrôle.">
     <meta name="twitter:image" content="https://aia-automatisation.fr/og-image.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <script defer src="https://analytics.aia-automatisation.fr/script.js" data-website-id="88cbfc09-24f7-49f7-be45-c73be8b7c011"></script>
     <link rel="stylesheet" href="tailwind.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,600;0,800;0,900;1,800;1,900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="aia.css">
+    <link rel="stylesheet" href="aia-accueil.css">
 
     <!-- Schema.org : LocalBusiness (mieux que ProfessionalService pour SEO local) -->
     <script type="application/ld+json">
@@ -40,7 +43,7 @@
         "@id": "https://aia-automatisation.fr/#business",
         "name": "AIA Automatisation",
         "alternateName": "AIA",
-        "description": "Automatisation IA sur-mesure pour coachs sportifs, freelances service, agences et PME. Libère 8 à 15h/semaine d'admin invisible.",
+        "description": "Automatisation IA sur-mesure pour coachs sportifs, freelances service, agences et PME. Libère du temps sur l'admin invisible.",
         "url": "https://aia-automatisation.fr",
         "logo": "https://aia-automatisation.fr/aia-logo.png",
         "image": "https://aia-automatisation.fr/og-image.png",
@@ -56,7 +59,6 @@
             { "@type": "City", "name": "Lille" }
         ],
         "serviceType": ["Automatisation IA", "Intelligence Artificielle", "Consulting digital", "Workflow automation", "n8n consulting"],
-        "priceRange": "€€",
         "email": "contact@aia-automatisation.fr",
         "telephone": "+33-7-78-49-29-61",
         "address": {
@@ -103,17 +105,11 @@
             "itemListElement": [
                 {
                     "@type": "Offer",
-                    "name": "Offre Standard",
-                    "description": "Automatisation 1-2 workflows métier (squelette ≥80% réutilisable)",
-                    "price": "3000",
-                    "priceCurrency": "EUR"
+                    "itemOffered": { "@type": "Service", "name": "Offre Standard", "description": "1 automatisation ciblée, sur vos outils existants" }
                 },
                 {
                     "@type": "Offer",
-                    "name": "Offre Confort",
-                    "description": "Orchestration multi-workflow (50-80% réutilisation)",
-                    "price": "4500-6000",
-                    "priceCurrency": "EUR"
+                    "itemOffered": { "@type": "Service", "name": "Offre Confort", "description": "Architecture complète multi-outils, orchestration de bout en bout" }
                 }
             ]
         }
@@ -131,12 +127,6 @@
                 "position": 1,
                 "name": "Accueil",
                 "item": "https://aia-automatisation.fr/"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Calcul ROI gratuit",
-                "item": "https://aia-automatisation.fr/#simulation"
             }
         ]
     }
@@ -151,7 +141,7 @@
             {
                 "@type": "Question",
                 "name": "Combien de temps pour etre operationnel ?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Entre 1 et 3 semaines selon la complexite. L'audit initial prend 60 secondes, le premier appel 30 minutes, et l'implementation demarre dans la foulee." }
+                "acceptedAnswer": { "@type": "Answer", "text": "Entre 1 et 3 semaines selon la complexite. Le premier appel prend 30 minutes, et l'implementation demarre dans la foulee." }
             },
             {
                 "@type": "Question",
@@ -171,636 +161,20 @@
             {
                 "@type": "Question",
                 "name": "Et si ca ne marche pas ?",
-                "acceptedAnswer": { "@type": "Answer", "text": "L'audit gratuit identifie ce qui est reellement automatisable avant tout engagement. On ne propose que ce qui fonctionne techniquement." }
+                "acceptedAnswer": { "@type": "Answer", "text": "On identifie ce qui est reellement automatisable avant tout engagement. On ne propose que ce qui fonctionne techniquement." }
             }
         ]
     }
     </script>
 
-    <style>
-        /* == VARIABLES == */
-        :root {
-            --c1:   #06b6d4;
-            --c2:   #3b82f6;
-            --c3:   #8b5cf6;
-            --c4:   #ec4899;
-            --success: #22c55e;
-            --grad: linear-gradient(135deg, var(--c1) 0%, var(--c2) 35%, var(--c3) 70%, var(--c4) 100%);
-            --grad90: linear-gradient(90deg, var(--c1), var(--c2), var(--c3));
-            --bg:   #000000;
-            --bg2:  #0a0a0a;
-        }
-
-        /* == RESET & BASE == */
-        *, *::before, *::after { box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background: var(--bg);
-            color: #f4f4f5;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        /* == DOT GRID == */
-        body::before {
-            content: '';
-            position: fixed; inset: 0; z-index: 0; pointer-events: none;
-            background-image: radial-gradient(rgba(255,255,255,0.055) 1px, transparent 1px);
-            background-size: 24px 24px;
-            -webkit-mask-image: radial-gradient(ellipse 100% 60% at 50% 0%, black 30%, transparent 80%);
-            mask-image: radial-gradient(ellipse 100% 60% at 50% 0%, black 30%, transparent 80%);
-        }
-
-        /* == AMBIENT GLOW == */
-        .ambient-hero {
-            position: absolute;
-            top: -200px; left: 50%; transform: translateX(-50%);
-            width: 800px; height: 550px;
-            background: radial-gradient(ellipse,
-                rgba(6,182,212,0.10) 0%,
-                rgba(59,130,246,0.07) 40%,
-                transparent 70%);
-            filter: blur(60px); border-radius: 50%;
-            pointer-events: none; z-index: 0;
-        }
-
-        /* == TOP BAR == */
-        .top-bar {
-            position: fixed; top: 0; left: 0; right: 0; height: 2px;
-            background: var(--grad); z-index: 200;
-        }
-
-        /* == UTILITIES == */
-        .mono { font-family: 'JetBrains Mono', monospace; }
-
-        .text-gradient {
-            background: var(--grad);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-            display: inline-block; line-height: 1.25;
-            padding-right: 0.15em; font-style: italic;
-        }
-
-        /* == TOASTS == */
-        #toast-container {
-            position: fixed; bottom: 24px; right: 24px; z-index: 10000;
-            display: flex; flex-direction: column; gap: 12px; pointer-events: none;
-        }
-        .toast {
-            pointer-events: auto;
-            background: rgba(8,8,8,0.97);
-            border: 1px solid rgba(255,255,255,0.08);
-            border-left: 3px solid var(--c2);
-            color: white; padding: 14px 20px; border-radius: 12px;
-            font-size: 13px; font-weight: 600;
-            backdrop-filter: blur(20px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
-            transform: translateX(120%);
-            transition: all 0.45s cubic-bezier(0.23,1,0.32,1);
-        }
-        .toast.show { transform: translateX(0); }
-        .toast-error { border-left-color: var(--c4); }
-
-        /* == NAV == */
-        .site-nav-wrap {
-            position: sticky; top: 2px; z-index: 100;
-            background: rgba(0,0,0,0.85);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-bottom: 1px solid rgba(255,255,255,0.04);
-        }
-        .site-nav {
-            position: relative; z-index: 50;
-            display: flex; align-items: center; justify-content: space-between;
-            padding: 16px 40px;
-            max-width: 1200px; margin: 0 auto;
-        }
-        @media (max-width: 640px) { .site-nav { padding: 14px 20px; } }
-
-        .nav-logo-link {
-            display: flex; align-items: center; gap: 12px;
-            text-decoration: none; flex-shrink: 0;
-        }
-        .nav-logo-link img {
-            height: 46px; width: auto; object-fit: contain;
-            filter: drop-shadow(0 0 10px rgba(6,182,212,0.2));
-            transition: filter .35s;
-        }
-        .nav-logo-link:hover img { filter: drop-shadow(0 0 20px rgba(6,182,212,0.5)); }
-        .nav-wordmark { display: flex; flex-direction: column; gap: 2px; }
-        .nw-top {
-            font-size: .92rem; font-weight: 900;
-            letter-spacing: -.01em; color: #fff;
-            text-transform: uppercase; line-height: 1;
-        }
-        .nw-sub {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: .5rem; font-weight: 500;
-            letter-spacing: .22em; color: rgba(255,255,255,0.28);
-            text-transform: uppercase; line-height: 1;
-        }
-        .nav-status {
-            display: flex; align-items: center; gap: 8px;
-            padding: 7px 16px;
-            background: rgba(6,182,212,0.04);
-            border: 1px solid rgba(6,182,212,0.14);
-            border-radius: 99px;
-        }
-        .nav-dot {
-            width: 7px; height: 7px; border-radius: 50%;
-            background: var(--c1);
-            box-shadow: 0 0 8px var(--c1);
-            animation: dotPulse 2.5s ease-in-out infinite;
-        }
-        @keyframes dotPulse {
-            0%,100% { box-shadow: 0 0 8px var(--c1); }
-            50% { box-shadow: 0 0 18px var(--c1), 0 0 30px rgba(6,182,212,0.3); }
-        }
-        @media (max-width: 480px) { .nav-status { display: none; } }
-
-        /* == HERO == */
-        .hero-outer {
-            position: relative; overflow: hidden;
-            padding: 0 24px;
-        }
-        .hero-stage {
-            position: relative; z-index: 10;
-            display: flex; flex-direction: column;
-            align-items: center; justify-content: center;
-            text-align: center;
-            padding: 72px 0 90px;
-            max-width: 860px; margin: 0 auto;
-        }
-
-        .hero-badges {
-            display: flex; flex-wrap: wrap; gap: 8px;
-            justify-content: center; margin-bottom: 36px;
-            opacity: 0; animation: fadeUpIn .7s cubic-bezier(.23,1,.32,1) .1s forwards;
-        }
-        .hero-badge {
-            display: inline-flex; align-items: center; gap: 6px;
-            padding: 6px 14px;
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.07);
-            border-radius: 99px;
-            font-size: 11px; font-weight: 500;
-            color: #d4d4d8; letter-spacing: .02em;
-            transition: border-color .25s, color .25s;
-        }
-        .hero-badge::before {
-            content: ''; width: 5px; height: 5px; border-radius: 50%;
-            flex-shrink: 0; background: var(--grad);
-        }
-        .hero-badge:hover { border-color: rgba(6,182,212,0.3); color: rgba(255,255,255,.8); }
-
-        .hero-h1 {
-            font-size: clamp(2.6rem, 7.5vw, 6rem);
-            font-weight: 800;
-            letter-spacing: -.04em;
-            line-height: 1.03;
-            margin-bottom: 26px;
-            opacity: 0; animation: fadeUpIn .85s cubic-bezier(.23,1,.32,1) .25s forwards;
-        }
-        .h1-white  { color: #fff; display: block; }
-        .h1-grad   {
-            display: block;
-            background: var(--grad);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-            font-style: italic; padding-bottom: .04em;
-        }
-
-        .hero-sub {
-            font-size: clamp(1rem, 1.6vw, 1.2rem);
-            font-weight: 400; color: #d4d4d8;
-            line-height: 1.75; max-width: 560px;
-            margin-bottom: 46px;
-            opacity: 0; animation: fadeUpIn .85s cubic-bezier(.23,1,.32,1) .4s forwards;
-        }
-        .hero-sub strong { color: #fff; font-weight: 700; }
-
-        .hero-cta-group {
-            display: flex; flex-direction: column;
-            align-items: center; gap: 14px;
-            opacity: 0; animation: fadeUpIn .85s cubic-bezier(.23,1,.32,1) .55s forwards;
-        }
-        .hero-btn {
-            display: inline-flex; align-items: center; gap: 10px;
-            padding: 18px 52px;
-            background: var(--grad);
-            border: none; border-radius: 14px;
-            font-family: inherit; font-size: 13px; font-weight: 700;
-            text-transform: uppercase; letter-spacing: 2px;
-            color: #fff; text-decoration: none; cursor: pointer;
-            position: relative; overflow: hidden;
-            transition: transform .2s cubic-bezier(.23,1,.32,1), box-shadow .3s;
-            box-shadow: 0 4px 24px rgba(59,130,246,.2);
-        }
-        .hero-btn::before {
-            content: '';
-            position: absolute; inset: 0;
-            background: linear-gradient(105deg, transparent 20%, rgba(255,255,255,.12) 50%, transparent 80%);
-            transform: translateX(-100%); transition: transform .55s;
-        }
-        .hero-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 12px 36px rgba(59,130,246,.35), 0 20px 60px rgba(139,92,246,.15);
-        }
-        .hero-btn:hover::before { transform: translateX(100%); }
-        .hero-btn-arrow {
-            display: flex; align-items: center; justify-content: center;
-            width: 20px; height: 20px;
-            background: rgba(255,255,255,.18); border-radius: 50%; font-size: 11px;
-            transition: transform .3s;
-        }
-        .hero-btn:hover .hero-btn-arrow { transform: translateX(4px); }
-        .hero-microcopy {
-            font-size: 11px; color: rgba(255,255,255,.2);
-            font-style: italic; letter-spacing: .01em;
-        }
-
-        .proof-strip {
-            margin-top: 68px; padding-top: 30px;
-            border-top: 1px solid rgba(255,255,255,.05);
-            width: 100%;
-            display: flex; flex-wrap: wrap; gap: 20px 40px;
-            justify-content: center; align-items: center;
-            opacity: 0; animation: fadeUpIn .85s cubic-bezier(.23,1,.32,1) .72s forwards;
-        }
-        .proof-item { display: flex; flex-direction: column; align-items: center; gap: 4px; }
-        .proof-value {
-            font-size: 1.5rem; font-weight: 800; letter-spacing: -.03em; line-height: 1;
-            background: var(--grad);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-        }
-        .proof-label {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 9px; text-transform: uppercase; letter-spacing: 2px;
-            color: rgba(255,255,255,.22);
-        }
-        .proof-sep { width: 1px; height: 30px; background: rgba(255,255,255,.06); }
-        @media (max-width: 480px) { .proof-sep { display: none; } }
-
-        @keyframes fadeUpIn {
-            from { opacity: 0; transform: translateY(22px); }
-            to   { opacity: 1; transform: none; }
-        }
-
-        /* == SECTION DIVIDER == */
-        .section-divider {
-            border: none; height: 1px;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.06), transparent);
-            margin: 0;
-        }
-
-        /* == STEP CARDS (A.I.A.) == */
-        .step-card {
-            position: relative;
-            display: flex; align-items: flex-start; gap: 16px;
-            padding: 20px 24px;
-            background: rgba(255,255,255,0.02);
-            border-radius: 16px; border: 1px solid rgba(255,255,255,0.05);
-            transition: all 0.5s cubic-bezier(0.23,1,0.32,1); overflow: hidden;
-        }
-        .step-card:hover {
-            border-color: rgba(6,182,212,0.15);
-            background: rgba(255,255,255,0.035);
-        }
-        .step-num {
-            font-size: 28px; font-weight: 900; line-height: 1;
-            background: var(--grad);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-            flex-shrink: 0; width: 36px; text-align: center;
-        }
-        .step-content { flex: 1; min-width: 0; }
-        .step-title {
-            font-size: 1rem; font-weight: 800; color: white;
-            text-transform: uppercase; letter-spacing: 0.5px;
-            margin-bottom: 4px; transition: 0.3s;
-        }
-        .step-card:hover .step-title { color: #06b6d4; }
-        .step-desc { font-size: 13px; color: #d4d4d8; line-height: 1.5; }
-        .step-tag {
-            display: inline-block; margin-top: 6px;
-            font-size: 10px; color: #52525b; font-style: italic;
-        }
-
-        /* == VERTICAL BADGES (metiers) == */
-        .vertical-badges {
-            display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;
-        }
-        .vertical-badge {
-            padding: 8px 20px;
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.08);
-            border-radius: 100px;
-            font-size: 13px; color: #d4d4d8;
-            transition: all 0.3s;
-            white-space: nowrap;
-        }
-        .vertical-badge:hover {
-            border-color: rgba(6,182,212,0.3);
-            color: #fff;
-            background: rgba(6,182,212,0.06);
-        }
-        .vertical-badge span { margin-right: 6px; }
-
-        /* == OFFERS == */
-        .offer-card {
-            padding: 40px 32px;
-            background: rgba(255,255,255,0.02);
-            border: 1px solid rgba(255,255,255,0.06);
-            border-radius: 28px;
-            transition: all 0.4s;
-        }
-        .offer-card:hover { border-color: rgba(255,255,255,0.1); }
-        .offer-card.featured {
-            border: 1px solid transparent;
-            background: linear-gradient(var(--bg2), var(--bg2)) padding-box,
-                        var(--grad) border-box;
-        }
-        .offer-name {
-            font-size: 11px; font-weight: 700; text-transform: uppercase;
-            letter-spacing: 3px; color: #d4d4d8; margin-bottom: 20px;
-        }
-        .offer-price {
-            font-size: 2.5rem; font-weight: 900; color: #fff;
-            letter-spacing: -0.03em; line-height: 1; margin-bottom: 4px;
-        }
-        .offer-from { font-size: 12px; color: #d4d4d8; margin-bottom: 28px; }
-        .offer-list { list-style: none; padding: 0; margin: 0 0 32px 0; }
-        .offer-list li {
-            display: flex; align-items: flex-start; gap: 10px;
-            padding: 10px 0;
-            border-bottom: 1px solid rgba(255,255,255,0.04);
-            font-size: 14px; color: #d4d4d8; line-height: 1.5;
-        }
-        .offer-list li::before {
-            content: '';
-            width: 6px; height: 6px; border-radius: 50%;
-            background: var(--success);
-            flex-shrink: 0;
-            margin-top: 7px;
-        }
-        .offer-cta {
-            display: block; width: 100%; padding: 16px;
-            text-align: center; text-decoration: none;
-            border-radius: 14px; font-size: 13px; font-weight: 700;
-            text-transform: uppercase; letter-spacing: 1.5px;
-            transition: all 0.3s;
-        }
-        .offer-cta-outline {
-            color: #fff;
-            border: 1px solid rgba(255,255,255,0.12);
-            background: transparent;
-        }
-        .offer-cta-outline:hover {
-            border-color: rgba(6,182,212,0.4);
-            background: rgba(6,182,212,0.05);
-        }
-        .offer-cta-grad {
-            color: #fff;
-            background: var(--grad);
-            border: none;
-            box-shadow: 0 4px 20px rgba(59,130,246,0.2);
-        }
-        .offer-cta-grad:hover {
-            box-shadow: 0 8px 32px rgba(59,130,246,0.35);
-            transform: translateY(-1px);
-        }
-
-        /* == OFFER TIMELINE (inline) == */
-        .offer-timeline {
-            display: flex; flex-wrap: wrap; gap: 6px;
-            margin-top: 12px; padding-top: 16px;
-            border-top: 1px solid rgba(255,255,255,0.04);
-        }
-        .offer-timeline-step {
-            font-size: 11px; color: #d4d4d8;
-            display: flex; align-items: center; gap: 4px;
-        }
-        .offer-timeline-step::before {
-            content: '';
-            width: 5px; height: 5px; border-radius: 50%;
-            background: var(--grad); flex-shrink: 0;
-        }
-        .offer-timeline-step + .offer-timeline-step::after { display: none; }
-
-        /* == TEMOIGNAGES == */
-        .temoignage-card {
-            padding: 28px 24px;
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.06);
-            border-radius: 20px;
-        }
-        .temoignage-chiffre {
-            font-size: 1.8rem; font-weight: 800;
-            background: var(--grad);
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-            margin-bottom: 12px;
-        }
-        .temoignage-texte {
-            font-size: 14px; color: #d4d4d8; line-height: 1.7;
-            margin-bottom: 16px; font-style: italic;
-        }
-        .temoignage-auteur {
-            font-size: 12px; color: #d4d4d8;
-        }
-
-        /* == FAQ == */
-        .faq-item { border-bottom: 1px solid rgba(255,255,255,0.06); }
-        .faq-question {
-            display: flex; align-items: center; justify-content: space-between;
-            padding: 20px 0; cursor: pointer; gap: 16px;
-            width: 100%; background: none; border: none; text-align: left;
-        }
-        .faq-question h3 {
-            font-size: 15px; font-weight: 600; color: #e4e4e7;
-            line-height: 1.5; margin: 0;
-        }
-        .faq-question:hover h3 { color: #fff; }
-        .faq-icon {
-            font-size: 18px; color: var(--c1); flex-shrink: 0;
-            transition: transform 0.3s;
-            font-family: 'JetBrains Mono', monospace; font-weight: 700;
-        }
-        .faq-answer {
-            max-height: 0; overflow: hidden;
-            transition: max-height 0.4s cubic-bezier(0.23,1,0.32,1);
-        }
-        .faq-answer-inner {
-            padding: 0 0 20px;
-            font-size: 14px; color: #d4d4d8; line-height: 1.8;
-        }
-        .faq-item.open .faq-answer { max-height: 300px; }
-        .faq-item.open .faq-icon { transform: rotate(45deg); }
-
-        /* == BTN GRAD (form) == */
-        .btn-grad {
-            background: var(--grad); background-size: 200% auto;
-            transition: 0.5s; color: white; border-radius: 16px;
-            font-weight: 800; text-transform: uppercase; letter-spacing: 1px;
-            display: flex; align-items: center; justify-content: center;
-            position: relative; overflow: hidden; border: none; cursor: pointer;
-        }
-        .btn-grad::before {
-            content: '';
-            position: absolute; inset: 0;
-            background: linear-gradient(105deg, transparent 20%, rgba(255,255,255,.1) 50%, transparent 80%);
-            transform: translateX(-100%); transition: transform .5s;
-        }
-        .btn-grad:hover { background-position: right center; box-shadow: 0 12px 36px rgba(59,130,246,0.3); }
-        .btn-grad:hover::before { transform: translateX(100%); }
-
-        /* == AUDIT BLOCK == */
-        .audit-shell {
-            background: var(--bg2);
-            border: 1px solid rgba(255,255,255,0.05);
-            border-radius: 40px;
-            padding: 40px 32px;
-            position: relative; overflow: hidden;
-            box-shadow: 0 40px 80px rgba(0,0,0,0.5);
-        }
-        @media (min-width: 768px) { .audit-shell { padding: 56px 64px; } }
-
-        .audit-scan {
-            position: absolute; left: 0; right: 0; height: 1px;
-            background: linear-gradient(90deg, transparent, rgba(6,182,212,0.25), transparent);
-            animation: scanLine 10s ease-in-out infinite; pointer-events: none; top: 0;
-        }
-        @keyframes scanLine {
-            0% { top: 0; opacity: 0; } 5% { opacity: 1; }
-            95% { opacity: 0.4; } 100% { top: 100%; opacity: 0; }
-        }
-
-        .audit-shell::before, .audit-shell::after {
-            content: ''; position: absolute;
-            width: 80px; height: 80px;
-        }
-        .audit-shell::before {
-            top: 0; left: 0;
-            border-top: 1px solid rgba(6,182,212,0.18);
-            border-left: 1px solid rgba(6,182,212,0.18);
-            border-radius: 40px 0 0 0;
-        }
-        .audit-shell::after {
-            bottom: 0; right: 0;
-            border-bottom: 1px solid rgba(6,182,212,0.18);
-            border-right: 1px solid rgba(6,182,212,0.18);
-            border-radius: 0 0 40px 0;
-        }
-
-        /* == FORM INPUTS == */
-        .field {
-            width: 100%;
-            background: rgba(255,255,255,0.04);
-            border: 1px solid rgba(255,255,255,0.12);
-            border-radius: 14px; padding: 18px 20px;
-            color: #fff; font-family: inherit; font-size: 16px;
-            outline: none; transition: border-color .3s, box-shadow .3s;
-            -webkit-appearance: none; appearance: none;
-        }
-        .field:focus {
-            border-color: rgba(6,182,212,0.6);
-            box-shadow: 0 0 0 3px rgba(6,182,212,0.12);
-        }
-        .field::placeholder { color: rgba(255,255,255,0.45); }
-        select.field option, select.field optgroup { background: #111; color: #e4e4e7; }
-
-        .field-label {
-            display: block;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px;
-            color: rgba(255,255,255,0.75); margin-bottom: 10px; font-weight: 600;
-        }
-
-        .outil-lbl {
-            display: flex; align-items: center; gap: 9px;
-            padding: 12px 14px;
-            background: rgba(255,255,255,0.04);
-            border: 1px solid rgba(255,255,255,0.14);
-            border-radius: 10px; font-size: 14px; color: rgba(255,255,255,0.78);
-            cursor: pointer; transition: all .2s;
-        }
-        .outil-lbl:hover { border-color: rgba(6,182,212,0.45); color: #fff; }
-        .outil-lbl:has(input:checked) { border-color: var(--c1); color: #fff; background: rgba(6,182,212,0.12); }
-
-        .ambition-lbl {
-            display: flex; align-items: center; gap: 12px;
-            padding: 16px 18px;
-            background: rgba(255,255,255,0.04);
-            border: 1px solid rgba(255,255,255,0.14);
-            border-radius: 12px; font-size: 14px; color: rgba(255,255,255,0.82);
-            cursor: pointer; transition: all .25s;
-        }
-        .ambition-lbl:hover { border-color: rgba(6,182,212,0.45); color: #fff; }
-        .ambition-lbl:has(input:checked) { border-color: var(--c1); color: #fff; background: rgba(6,182,212,0.12); }
-
-        input[type="checkbox"], input[type="radio"] { accent-color: var(--c1); flex-shrink: 0; }
-
-        /* == RESULTS == */
-        .res-card {
-            padding: 24px 20px; border-radius: 16px; text-align: center;
-            background: rgba(255,255,255,0.02);
-            border: 1px solid rgba(255,255,255,0.06);
-            transition: border-color .3s;
-        }
-        .res-card:hover { border-color: rgba(6,182,212,0.2); }
-
-        /* == TYPEWRITER == */
-        #typewriter-text {
-            white-space: pre-line; color: rgba(255,255,255,.75);
-            font-size: 14px; line-height: 1.9;
-            padding: 32px 36px;
-            background: rgba(255,255,255,0.015);
-            border: 1px solid rgba(255,255,255,0.05);
-            border-radius: 20px; min-height: 120px;
-        }
-
-        /* == MENTIONS MODAL == */
-        #mentions-modal {
-            display: none; position: fixed; inset: 0;
-            background: rgba(0,0,0,0.92); z-index: 500;
-            align-items: center; justify-content: center; padding: 20px;
-        }
-
-        /* == SCROLL REVEAL == */
-        .reveal {
-            opacity: 0; transform: translateY(24px);
-            transition: opacity .8s cubic-bezier(.23,1,.32,1), transform .8s cubic-bezier(.23,1,.32,1);
-        }
-        .reveal.in-view { opacity: 1; transform: none; }
-        .stagger > * {
-            opacity: 0; transform: translateY(18px);
-            transition: opacity .6s cubic-bezier(.23,1,.32,1), transform .6s cubic-bezier(.23,1,.32,1);
-        }
-        .stagger.in-view > *:nth-child(1) { opacity:1;transform:none; }
-        .stagger.in-view > *:nth-child(2) { opacity:1;transform:none;transition-delay:.1s; }
-        .stagger.in-view > *:nth-child(3) { opacity:1;transform:none;transition-delay:.2s; }
-        .stagger.in-view > *:nth-child(4) { opacity:1;transform:none;transition-delay:.3s; }
-        .stagger.in-view > *:nth-child(5) { opacity:1;transform:none;transition-delay:.4s; }
-        .stagger.in-view > *:nth-child(6) { opacity:1;transform:none;transition-delay:.5s; }
-
-        footer { position: relative; z-index: 30; }
-
-        ::-webkit-scrollbar { width: 4px; }
-        ::-webkit-scrollbar-track { background: #000; }
-        ::-webkit-scrollbar-thumb { background: var(--c3); border-radius: 2px; }
-    </style>
 </head>
 <body>
-
-<!-- Top gradient bar -->
-<div class="top-bar"></div>
-
-<!-- Toast container -->
-<div id="toast-container"></div>
 
 <!-- ================================================================
      HERO
      ================================================================ -->
 <!-- NAV (sticky, hors hero pour que sticky fonctionne) -->
-<div class="site-nav-wrap">
+<div class="entete site-nav-wrap">
     <nav class="site-nav">
         <a href="/" class="nav-logo-link">
             <img src="aia-mark.png" alt="AIA Automatisation" width="46" height="46">
@@ -809,18 +183,15 @@
                 <span class="nw-sub">Automatisation</span>
             </div>
         </a>
-        <div class="nav-status">
-            <div class="nav-dot"></div>
-            <span class="mono" style="font-size:9px;color:rgba(6,182,212,0.75);text-transform:uppercase;letter-spacing:2px;">Agent Op&eacute;rationnel</span>
-        </div>
     </nav>
 </div>
 
 <div class="hero-outer">
-    <div class="ambient-hero"></div>
+    <canvas id="reseau" aria-hidden="true"></canvas>
 
     <!-- STAGE -->
-    <div class="hero-stage">
+    <div class="hero-stage"><div class="cadre-page">
+        <div class="hero-grille"><div>
         <div class="hero-badges">
             <span class="hero-badge">Freelances</span>
             <span class="hero-badge">TPE</span>
@@ -833,63 +204,69 @@
         </h1>
 
         <p class="hero-sub">
-            Vous perdez des heures sur des t&acirc;ches que l'IA fait en <strong>10 secondes</strong>.
+            Vous perdez des heures sur des t&acirc;ches que l'IA peut faire <strong>&agrave; votre place</strong>.
             On construit votre syst&egrave;me d'automatisation <strong>sur-mesure</strong>, sur vos propres outils.
         </p>
 
         <div class="hero-cta-group">
-            <a href="#audit" class="hero-btn">
-                Lancer mon audit gratuit <span class="hero-btn-arrow">&rarr;</span>
-            </a>
-            <span class="hero-microcopy">L'agent IA analyse votre &eacute;cosyst&egrave;me en 60 secondes &mdash; gratuit.</span>
+<div class="contact">
+    <a href="mailto:contact@aia-automatisation.fr" class="hero-btn">M'écrire</a>
+    <span class="contact-adresse"><span>contact@aia-automatisation.fr</span><button type="button" data-copier="contact@aia-automatisation.fr" aria-live="polite" hidden>Copier l'adresse</button></span>
+</div>
         </div>
 
-        <div class="proof-strip">
-            <div class="proof-item">
-                <span class="proof-value">10h+</span>
-                <span class="proof-label">r&eacute;cup&eacute;r&eacute;es / semaine</span>
+        </div>
+            <div class="noyau" id="noyau" aria-hidden="true">
+                <svg viewBox="0 0 220 220" fill="none">
+                    <defs>
+                        <linearGradient id="pl" x1="110" y1="30" x2="110" y2="190" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FBFBFD"/><stop offset="1" stop-color="#A9ACB3"/></linearGradient>
+                        <linearGradient id="co" x1="110" y1="68" x2="110" y2="174" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4179F2"/><stop offset=".55" stop-color="#4A3FF5"/><stop offset="1" stop-color="#934FFE"/></linearGradient>
+                        <linearGradient id="re" x1="110" y1="70" x2="110" y2="125" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+                        <linearGradient id="bal"><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset=".65" stop-color="#fff" stop-opacity="0"/></linearGradient>
+                        <radialGradient id="lu"><stop offset="0" stop-color="#5B5CFF" stop-opacity=".55"/><stop offset=".5" stop-color="#4179F2" stop-opacity=".14"/><stop offset="1" stop-color="#4179F2" stop-opacity="0"/></radialGradient>
+                        <path id="pA" d="M88 38C89.5 34.5 92.8 32 96.6 32H123.4C127.2 32 130.5 34.5 132 38L182 174C183.8 178.9 180.2 184 175 184H153C149.4 184 146.2 181.8 144.9 178.4L135.5 153H125V129H127L110 80L93 129H95V153H84.5L75.1 178.4C73.8 181.8 70.6 184 67 184H45C39.8 184 36.2 178.9 38 174L88 38Z"/>
+                        <clipPath id="clipA"><use href="#pA"/></clipPath>
+                    </defs>
+                    <circle class="lueur" cx="110" cy="110" r="118" fill="url(#lu)"/>
+                    <g class="tourne"><circle cx="110" cy="110" r="104" stroke="#fff" stroke-opacity=".08"/><g stroke="#fff"><line x1="110.0" y1="6.0" x2="110.0" y2="13.0" stroke-opacity="0.3"/><line x1="120.9" y1="6.6" x2="120.6" y2="9.6" stroke-opacity="0.12"/><line x1="131.6" y1="8.3" x2="131.0" y2="11.2" stroke-opacity="0.12"/><line x1="142.1" y1="11.1" x2="141.2" y2="13.9" stroke-opacity="0.12"/><line x1="152.3" y1="15.0" x2="151.1" y2="17.7" stroke-opacity="0.12"/><line x1="162.0" y1="19.9" x2="158.5" y2="26.0" stroke-opacity="0.3"/><line x1="171.1" y1="25.9" x2="169.4" y2="28.3" stroke-opacity="0.12"/><line x1="179.6" y1="32.7" x2="177.6" y2="34.9" stroke-opacity="0.12"/><line x1="187.3" y1="40.4" x2="185.1" y2="42.4" stroke-opacity="0.12"/><line x1="194.1" y1="48.9" x2="191.7" y2="50.6" stroke-opacity="0.12"/><line x1="200.1" y1="58.0" x2="194.0" y2="61.5" stroke-opacity="0.3"/><line x1="205.0" y1="67.7" x2="202.3" y2="68.9" stroke-opacity="0.12"/><line x1="208.9" y1="77.9" x2="206.1" y2="78.8" stroke-opacity="0.12"/><line x1="211.7" y1="88.4" x2="208.8" y2="89.0" stroke-opacity="0.12"/><line x1="213.4" y1="99.1" x2="210.4" y2="99.4" stroke-opacity="0.12"/><line x1="214.0" y1="110.0" x2="207.0" y2="110.0" stroke-opacity="0.3"/><line x1="213.4" y1="120.9" x2="210.4" y2="120.6" stroke-opacity="0.12"/><line x1="211.7" y1="131.6" x2="208.8" y2="131.0" stroke-opacity="0.12"/><line x1="208.9" y1="142.1" x2="206.1" y2="141.2" stroke-opacity="0.12"/><line x1="205.0" y1="152.3" x2="202.3" y2="151.1" stroke-opacity="0.12"/><line x1="200.1" y1="162.0" x2="194.0" y2="158.5" stroke-opacity="0.3"/><line x1="194.1" y1="171.1" x2="191.7" y2="169.4" stroke-opacity="0.12"/><line x1="187.3" y1="179.6" x2="185.1" y2="177.6" stroke-opacity="0.12"/><line x1="179.6" y1="187.3" x2="177.6" y2="185.1" stroke-opacity="0.12"/><line x1="171.1" y1="194.1" x2="169.4" y2="191.7" stroke-opacity="0.12"/><line x1="162.0" y1="200.1" x2="158.5" y2="194.0" stroke-opacity="0.3"/><line x1="152.3" y1="205.0" x2="151.1" y2="202.3" stroke-opacity="0.12"/><line x1="142.1" y1="208.9" x2="141.2" y2="206.1" stroke-opacity="0.12"/><line x1="131.6" y1="211.7" x2="131.0" y2="208.8" stroke-opacity="0.12"/><line x1="120.9" y1="213.4" x2="120.6" y2="210.4" stroke-opacity="0.12"/><line x1="110.0" y1="214.0" x2="110.0" y2="207.0" stroke-opacity="0.3"/><line x1="99.1" y1="213.4" x2="99.4" y2="210.4" stroke-opacity="0.12"/><line x1="88.4" y1="211.7" x2="89.0" y2="208.8" stroke-opacity="0.12"/><line x1="77.9" y1="208.9" x2="78.8" y2="206.1" stroke-opacity="0.12"/><line x1="67.7" y1="205.0" x2="68.9" y2="202.3" stroke-opacity="0.12"/><line x1="58.0" y1="200.1" x2="61.5" y2="194.0" stroke-opacity="0.3"/><line x1="48.9" y1="194.1" x2="50.6" y2="191.7" stroke-opacity="0.12"/><line x1="40.4" y1="187.3" x2="42.4" y2="185.1" stroke-opacity="0.12"/><line x1="32.7" y1="179.6" x2="34.9" y2="177.6" stroke-opacity="0.12"/><line x1="25.9" y1="171.1" x2="28.3" y2="169.4" stroke-opacity="0.12"/><line x1="19.9" y1="162.0" x2="26.0" y2="158.5" stroke-opacity="0.3"/><line x1="15.0" y1="152.3" x2="17.7" y2="151.1" stroke-opacity="0.12"/><line x1="11.1" y1="142.1" x2="13.9" y2="141.2" stroke-opacity="0.12"/><line x1="8.3" y1="131.6" x2="11.2" y2="131.0" stroke-opacity="0.12"/><line x1="6.6" y1="120.9" x2="9.6" y2="120.6" stroke-opacity="0.12"/><line x1="6.0" y1="110.0" x2="13.0" y2="110.0" stroke-opacity="0.3"/><line x1="6.6" y1="99.1" x2="9.6" y2="99.4" stroke-opacity="0.12"/><line x1="8.3" y1="88.4" x2="11.2" y2="89.0" stroke-opacity="0.12"/><line x1="11.1" y1="77.9" x2="13.9" y2="78.8" stroke-opacity="0.12"/><line x1="15.0" y1="67.7" x2="17.7" y2="68.9" stroke-opacity="0.12"/><line x1="19.9" y1="58.0" x2="26.0" y2="61.5" stroke-opacity="0.3"/><line x1="25.9" y1="48.9" x2="28.3" y2="50.6" stroke-opacity="0.12"/><line x1="32.7" y1="40.4" x2="34.9" y2="42.4" stroke-opacity="0.12"/><line x1="40.4" y1="32.7" x2="42.4" y2="34.9" stroke-opacity="0.12"/><line x1="48.9" y1="25.9" x2="50.6" y2="28.3" stroke-opacity="0.12"/><line x1="58.0" y1="19.9" x2="61.5" y2="26.0" stroke-opacity="0.3"/><line x1="67.7" y1="15.0" x2="68.9" y2="17.7" stroke-opacity="0.12"/><line x1="77.9" y1="11.1" x2="78.8" y2="13.9" stroke-opacity="0.12"/><line x1="88.4" y1="8.3" x2="89.0" y2="11.2" stroke-opacity="0.12"/><line x1="99.1" y1="6.6" x2="99.4" y2="9.6" stroke-opacity="0.12"/></g><path d="M110 6 A104 104 0 0 1 200 58" stroke="url(#co)" stroke-width="1.6" stroke-linecap="round"/></g>
+                    <g class="tourne inv"><circle cx="110" cy="110" r="90" stroke="#8F7CFF" stroke-opacity=".25" stroke-dasharray="2 6"/><circle cx="110" cy="20" r="2.6" fill="#DDE4FF"/></g>
+                    <circle class="onde" cx="110" cy="118" r="16" stroke="#9DB0FF" stroke-width=".5"/>
+                    <use href="#pA" class="trace" stroke="#E6E9F2" stroke-width="1.2"/>
+                    <g class="remplit"><use href="#pA" fill="url(#pl)"/><g clip-path="url(#clipA)"><g class="balai"><rect x="-60" y="20" width="120" height="180" fill="url(#bal)" opacity=".5" transform="skewX(-18)"/></g></g></g>
+                    <rect x="88" y="62" width="44" height="112" rx="22" fill="#000" opacity=".9" class="remplit"/>
+                    <g class="pilule">
+                        <rect x="97" y="72" width="26" height="92" rx="13" fill="url(#co)"/>
+                        <rect class="eclat" x="92" y="67" width="36" height="102" rx="18" stroke="#8FA6FF" stroke-width="1"/>
+                        <circle class="bille" cx="110" cy="150" r="9" fill="#fff"/>
+                        <rect x="98" y="73" width="24" height="90" rx="12" stroke="#fff" stroke-opacity=".3" stroke-width="1.2"/>
+                        <rect x="101" y="75" width="18" height="42" rx="9" fill="url(#re)"/>
+                    </g>
+                </svg>
             </div>
-            <div class="proof-sep"></div>
-            <div class="proof-item">
-                <span class="proof-value">90j</span>
-                <span class="proof-label">retour sur invest.</span>
-            </div>
-            <div class="proof-sep"></div>
-            <div class="proof-item">
-                <span class="proof-value">24/7</span>
-                <span class="proof-label">agents actifs</span>
-            </div>
-            <div class="proof-sep"></div>
-            <div class="proof-item">
-                <span class="proof-value">0</span>
-                <span class="proof-label">ligne de code requise</span>
-            </div>
+        </div>
         </div>
     </div>
 </div>
 
-<hr class="section-divider">
-
 <!-- ================================================================
      METHODE A.I.A.
      ================================================================ -->
-<section class="max-w-5xl mx-auto px-6 py-10 md:py-16 relative z-20">
-    <div class="text-center mb-8 reveal">
-        <h2 class="text-xs mono tracking-[0.4em] text-zinc-600 uppercase mb-4">// M&eacute;thode</h2>
-        <div class="text-2xl sm:text-3xl md:text-5xl font-black uppercase italic leading-tight" style="word-spacing: 0.1em;">
-            <span style="white-space:nowrap;"><span class="text-gradient">A</span>nalyser.</span><br class="sm:hidden">
-            <span style="white-space:nowrap;"><span class="text-gradient">I</span>mpl&eacute;menter.</span><br class="sm:hidden">
-            <span style="white-space:nowrap;"><span class="text-gradient">A</span>utomatiser.</span>
+<section class="zone"><div class="cadre-page">
+    <div class="reveal">
+        <h2 class="oeil">// M&eacute;thode</h2>
+        <div class="titre">
+            <span style="white-space:nowrap;"><span class="lettre">A</span>nalyser.</span><br class="sm:hidden">
+            <span style="white-space:nowrap;"><span class="lettre">I</span>mpl&eacute;menter.</span><br class="sm:hidden">
+            <span style="white-space:nowrap;"><span class="lettre">A</span>utomatiser.</span>
         </div>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 stagger max-w-4xl mx-auto">
+    <div class="pas-grille stagger">
         <div class="step-card">
             <div class="step-num">1</div>
             <div class="step-content">
                 <div class="step-title">Analyser</div>
-                <div class="step-desc">L'IA identifie vos t&acirc;ches chronophages et calcule votre gain.</div>
-                <div class="step-tag">60s &mdash; gratuit</div>
+                <div class="step-desc">On identifie vos t&acirc;ches chronophages et on estime votre gain.</div>
             </div>
         </div>
         <div class="step-card">
@@ -905,294 +282,72 @@
             <div class="step-content">
                 <div class="step-title">Automatiser</div>
                 <div class="step-desc">Le syst&egrave;me tourne en autonomie. Check-in auto &agrave; J+7.</div>
-                <div class="step-tag">Autonome &mdash; 24/7</div>
+                <div class="step-tag">Autonome</div>
             </div>
         </div>
     </div>
-</section>
 
-<hr class="section-divider">
-
-<!-- ================================================================
-     AUDIT / DIAGNOSTIC IA
-     ================================================================ -->
-<section id="audit" class="py-20 px-4 sm:px-6 relative z-20">
-    <div class="max-w-4xl mx-auto">
-        <div class="text-center mb-12 reveal">
-            <h2 class="text-xs mono tracking-[0.4em] text-zinc-600 uppercase mb-4">// &Eacute;tape 1 &mdash; Analyser</h2>
-            <div class="text-3xl md:text-5xl font-black">
-                Votre <span class="text-gradient">diagnostic gratuit</span> en 60s
-            </div>
-            <p class="text-zinc-500 text-sm mt-4 max-w-lg mx-auto">L'agent IA identifie vos automatisations prioritaires et calcule votre gain r&eacute;el.</p>
+    <!-- Illustration : vos outils, la capsule AIA, ce qui s'enchaîne tout seul -->
+    <figure class="moteur" id="moteur">
+        <ul class="moteur-outils"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7.5l8 6 8-6"/></svg>Gmail</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M4 9h16M4 15h16M11 9v12"/></svg>Sheets</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>Notion</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>Calendly</li></ul>
+        <div class="moteur-coeur" aria-hidden="true">
+            <svg class="flux couche" viewBox="0 0 400 380" preserveAspectRatio="none"><path class="fil" d="M0 43C90 43 90 190 200 190"/><path class="fil" d="M0 141C90 141 90 190 200 190"/><path class="fil" d="M0 239C90 239 90 190 200 190"/><path class="fil" d="M0 337C90 337 90 190 200 190"/><path class="jet " pathLength="100" style="animation-delay:0.0s" d="M0 43C90 43 90 190 200 190"/><path class="jet " pathLength="100" style="animation-delay:0.5s" d="M0 141C90 141 90 190 200 190"/><path class="jet " pathLength="100" style="animation-delay:1.0s" d="M0 239C90 239 90 190 200 190"/><path class="jet " pathLength="100" style="animation-delay:1.5s" d="M0 337C90 337 90 190 200 190"/><path class="fil" d="M200 190C310 190 310 43 400 43"/><path class="fil" d="M200 190C310 190 310 141 400 141"/><path class="fil" d="M200 190C310 190 310 239 400 239"/><path class="fil" d="M200 190C310 190 310 337 400 337"/><path class="jet sort" pathLength="100" style="animation-delay:2.1s" d="M200 190C310 190 310 43 400 43"/><path class="jet sort" pathLength="100" style="animation-delay:2.6s" d="M200 190C310 190 310 141 400 141"/><path class="jet sort" pathLength="100" style="animation-delay:3.1s" d="M200 190C310 190 310 239 400 239"/><path class="jet sort" pathLength="100" style="animation-delay:3.6s" d="M200 190C310 190 310 337 400 337"/></svg>
+            <svg class="flux debout" viewBox="0 0 400 210" preserveAspectRatio="none"><path class="fil" d="M45 0C45 60 200 50 200 105"/><path class="fil" d="M148 0C148 60 200 50 200 105"/><path class="fil" d="M252 0C252 60 200 50 200 105"/><path class="fil" d="M355 0C355 60 200 50 200 105"/><path class="jet " pathLength="100" style="animation-delay:0.0s" d="M45 0C45 60 200 50 200 105"/><path class="jet " pathLength="100" style="animation-delay:0.5s" d="M148 0C148 60 200 50 200 105"/><path class="jet " pathLength="100" style="animation-delay:1.0s" d="M252 0C252 60 200 50 200 105"/><path class="jet " pathLength="100" style="animation-delay:1.5s" d="M355 0C355 60 200 50 200 105"/><path class="fil" d="M200 105V210"/><path class="jet sort" pathLength="100" style="animation-delay:2.1s" d="M200 105V210"/></svg>
+            <div class="gelule"></div>
         </div>
-
-        <div class="audit-shell reveal">
-            <div class="audit-scan"></div>
-
-            <!-- Header -->
-            <div class="flex items-center justify-center gap-3 mb-8 pb-5 border-b border-white/5">
-                <div class="nav-dot"></div>
-                <span class="mono text-[10px] uppercase tracking-widest font-bold" style="color:rgba(6,182,212,0.75);">Agent AIA &mdash; Diagnostic en ligne</span>
-            </div>
-
-            <!-- STEP 1 -->
-            <div id="step1" class="text-left">
-
-                <div class="space-y-6">
-                    <!-- Metier (en premier : le visiteur se reconnait) -->
-                    <div>
-                        <label class="field-label">Quel est votre m&eacute;tier ?</label>
-                        <select id="metier" class="field">
-                            <option value="">S&eacute;lectionnez votre secteur</option>
-                            <optgroup label="Services">
-                                <option value="Consultant / Coach">Consultant / Coach</option>
-                                <option value="Comptable / Expert-comptable">Comptable / Expert-comptable</option>
-                                <option value="Avocat / Juridique">Avocat / Juridique</option>
-                                <option value="Agent immobilier">Agent immobilier</option>
-                                <option value="Assureur / Courtier">Assureur / Courtier</option>
-                                <option value="RH / Recrutement">RH / Recrutement</option>
-                            </optgroup>
-                            <optgroup label="Commerce">
-                                <option value="E-commerce">E-commerce</option>
-                                <option value="Restauration / H&ocirc;tellerie">Restauration / H&ocirc;tellerie</option>
-                                <option value="Commerce de d&eacute;tail">Commerce de d&eacute;tail</option>
-                            </optgroup>
-                            <optgroup label="Technique">
-                                <option value="Artisan / BTP">Artisan / BTP</option>
-                                <option value="Agence web / Marketing">Agence web / Marketing</option>
-                                <option value="D&eacute;veloppeur / IT">D&eacute;veloppeur / IT</option>
-                            </optgroup>
-                            <optgroup label="Sant&eacute; &amp; Bien-&ecirc;tre">
-                                <option value="Praticien sant&eacute;">Praticien sant&eacute;</option>
-                                <option value="Coach sportif">Coach sportif</option>
-                                <option value="Th&eacute;rapeute / Psychologue">Th&eacute;rapeute / Psychologue</option>
-                            </optgroup>
-                            <optgroup label="Autre">
-                                <option value="Formation / &Eacute;ducation">Formation / &Eacute;ducation</option>
-                                <option value="Logistique / Transport">Logistique / Transport</option>
-                                <option value="Autre">Autre</option>
-                            </optgroup>
-                        </select>
-                    </div>
-
-                    <!-- Row : structure + equipe + temps -->
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                        <div>
-                            <label class="field-label">Votre structure</label>
-                            <select id="profil" class="field">
-                                <option value="">S&eacute;lectionnez</option>
-                                <option value="freelance">Freelance / Ind&eacute;pendant</option>
-                                <option value="tpe">TPE (1-5 pers.)</option>
-                                <option value="pme">PME (5-50 pers.)</option>
-                                <option value="agence">Agence / Cabinet</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label class="field-label">Taille de l'&eacute;quipe</label>
-                            <input type="number" id="equipe" value="1" min="1" class="field">
-                        </div>
-                        <div>
-                            <label class="field-label">Heures perdues / semaine</label>
-                            <input type="number" id="temps" placeholder="Ex: 10" class="field">
-                        </div>
-                    </div>
-
-                    <!-- Frein -->
-                    <div>
-                        <div class="flex justify-between items-center mb-2">
-                            <label class="field-label" style="margin:0;">D&eacute;crivez votre t&acirc;che la plus chronophage</label>
-                            <span id="word-count" class="mono text-[9px] uppercase" style="color:var(--c4)">0 / 15 mots</span>
-                        </div>
-                        <textarea id="frein" oninput="updateWordCount()" placeholder="Ex: Chaque semaine je relance manuellement mes clients en attente, je ressaisis leurs informations dans mon outil de suivi et je r&eacute;ponds aux m&ecirc;mes questions r&eacute;currentes — facilement 3h perdues qui pourraient &ecirc;tre automatis&eacute;es." class="field" style="height:120px;resize:none;"></textarea>
-                    </div>
-
-                    <!-- Outils -->
-                    <div>
-                        <label class="field-label">Quels outils utilisez-vous ?</label>
-                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
-                            <label class="outil-lbl"><input type="checkbox" value="Excel / Google Sheets" class="outil-check"> Excel / Sheets</label>
-                            <label class="outil-lbl"><input type="checkbox" value="Gmail / Outlook" class="outil-check"> Gmail / Outlook</label>
-                            <label class="outil-lbl"><input type="checkbox" value="Notion" class="outil-check"> Notion</label>
-                            <label class="outil-lbl"><input type="checkbox" value="Airtable" class="outil-check"> Airtable</label>
-                            <label class="outil-lbl"><input type="checkbox" value="HubSpot" class="outil-check"> HubSpot</label>
-                            <label class="outil-lbl"><input type="checkbox" value="Calendly" class="outil-check"> Calendly</label>
-                            <label class="outil-lbl"><input type="checkbox" value="Doctolib" class="outil-check"> Doctolib</label>
-                            <label class="outil-lbl"><input type="checkbox" value="Pennylane / Sellsy" class="outil-check"> Pennylane / Sellsy</label>
-                            <label class="outil-lbl"><input type="checkbox" value="Trello / Asana" class="outil-check"> Trello / Asana</label>
-                            <label class="outil-lbl"><input type="checkbox" value="WooCommerce / Prestashop" class="outil-check"> WooCommerce</label>
-                            <label class="outil-lbl"><input type="checkbox" value="Slack" class="outil-check"> Slack</label>
-                            <label class="outil-lbl"><input type="checkbox" value="Autre" class="outil-check"> Autre</label>
-                        </div>
-                    </div>
-
-                    <!-- Ambition -->
-                    <div>
-                        <label class="field-label">Quelle est votre priorit&eacute; ?</label>
-                        <div class="flex flex-col gap-3">
-                            <label class="ambition-lbl">
-                                <input type="radio" name="ambition" value="Garder mes outils et automatiser">
-                                <span>Garder mes outils et automatiser</span>
-                            </label>
-                            <label class="ambition-lbl">
-                                <input type="radio" name="ambition" value="Migrer vers de nouveaux outils">
-                                <span>Migrer vers de nouveaux outils</span>
-                            </label>
-                            <label class="ambition-lbl">
-                                <input type="radio" name="ambition" value="J'ai besoin de conseils pour d&eacute;marrer">
-                                <span>J'ai besoin de conseils pour d&eacute;marrer</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <button onclick="calculateLocal()" class="w-full py-5 btn-grad text-sm font-black uppercase tracking-widest shadow-2xl">
-                        Lancer le diagnostic &rarr;
-                    </button>
-                    <p class="text-[10px] text-center text-zinc-600 mt-3">Gratuit &mdash; aucune donn&eacute;e stock&eacute;e sans votre accord</p>
-                </div>
-            </div><!-- /step1 -->
-
-            <!-- STEP 2 -->
-            <div id="step2" class="hidden text-center">
-                <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full mb-8"
-                     style="background:rgba(6,182,212,0.06);border:1px solid rgba(6,182,212,0.15);">
-                    <div class="nav-dot" style="width:6px;height:6px;"></div>
-                    <span class="mono text-[10px] uppercase tracking-widest" style="color:rgba(6,182,212,.8);">Simulation termin&eacute;e</span>
-                </div>
-
-                <div id="local-gain-semaine" class="text-3xl font-black mb-2"
-                     style="background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">0 &euro;</div>
-                <p class="mono text-[10px] text-zinc-600 uppercase tracking-widest mb-3">perdus chaque semaine</p>
-                <div id="local-gain" class="text-5xl md:text-8xl font-black text-white mb-4 tracking-tight">0 &euro;</div>
-                <p class="mono text-[10px] text-zinc-600 uppercase tracking-widest mb-4">valeur annuelle r&eacute;cup&eacute;rable</p>
-
-                <p class="mono text-[10px] text-zinc-500 italic mb-10">
-                    Estimation bas&eacute;e sur un taux horaire moyen de 60&euro; et 48 semaines travaill&eacute;es.
-                </p>
-
-                <div class="bg-white rounded-[28px] p-8 max-w-md mx-auto text-left">
-                    <p class="text-[9px] font-bold uppercase tracking-widest text-zinc-500 mb-4">Ce que vous recevez</p>
-                    <div class="flex flex-col gap-3 mb-6">
-                        <div class="flex items-start gap-3">
-                            <span style="color:#3b82f6;font-size:15px;line-height:1.2;">&#x2726;</span>
-                            <div>
-                                <p class="text-black font-bold text-[12px] leading-tight">Vos 3 automatisations prioritaires</p>
-                                <p class="text-zinc-500 text-[11px] leading-relaxed mt-0.5">Identifi&eacute;es &agrave; partir de ce que vous avez d&eacute;crit &mdash; sp&eacute;cifiques &agrave; votre m&eacute;tier et vos outils.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <span style="color:#8b5cf6;font-size:15px;line-height:1.2;">&#x2726;</span>
-                            <div>
-                                <p class="text-black font-bold text-[12px] leading-tight">30 minutes offertes avec Arnaud</p>
-                                <p class="text-zinc-500 text-[11px] leading-relaxed mt-0.5">Pour affiner l'analyse et valider ce qui est techniquement faisable dans votre contexte.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div style="height:1px;background:#f0f0f0;margin-bottom:20px;"></div>
-
-                    <h4 class="text-black font-black text-lg md:text-xl mb-2 uppercase italic leading-none">D&eacute;bloquer l'Audit Complet</h4>
-                    <p class="text-zinc-400 text-[10px] mb-5 leading-relaxed">Votre email professionnel suffit &mdash; aucune carte bancaire, aucun engagement.</p>
-
-                    <input type="email" id="email" placeholder="votre@email.com"
-                           class="w-full px-5 py-4 rounded-xl border border-zinc-200 text-black text-sm mb-3 focus:outline-none focus:ring-2 focus:ring-blue-400">
-
-                    <button onclick="sendToN8N()" id="finalSubmit"
-                            class="w-full py-4 rounded-xl bg-black text-white font-bold text-sm uppercase tracking-widest hover:bg-zinc-900 transition">
-                        Recevoir mon audit &rarr;
-                    </button>
-                </div>
-            </div><!-- /step2 -->
-
-            <!-- STEP RESULTS -->
-            <div id="step-results" class="hidden text-left">
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10 stagger">
-                    <div class="res-card">
-                        <span class="mono text-[9px] text-zinc-500 uppercase block mb-2 tracking-widest">Gain Annuel Potentiel</span>
-                        <span id="res-gain" class="text-3xl font-black text-white">0 &euro;</span>
-                        <span class="mono text-[9px] text-zinc-600 block mt-1">Calcul&eacute; apr&egrave;s analyse IA de votre profil</span>
-                    </div>
-                    <div class="res-card" style="border-color:rgba(139,92,246,0.12);">
-                        <span class="mono text-[9px] text-zinc-500 uppercase block mb-2 tracking-widest">Rentabilis&eacute; en</span>
-                        <span id="res-rentabilisation" class="text-3xl font-black" style="color:var(--c3)">0 jours</span>
-                    </div>
-                    <div class="res-card" style="border-color:rgba(59,130,246,0.12);">
-                        <span class="mono text-[9px] text-zinc-500 uppercase block mb-2 tracking-widest">Heures r&eacute;cup&eacute;r&eacute;es</span>
-                        <span id="res-heures" class="text-3xl font-black" style="color:var(--c2)">0 h</span>
-                    </div>
-                </div>
-
-                <div class="mb-12">
-                    <div class="flex justify-between items-center mb-4">
-                        <h3 class="text-gradient text-2xl font-black italic uppercase">Audit Strat&eacute;gique de l'IA :</h3>
-                        <button onclick="location.reload()" class="mono text-[9px] text-zinc-600 uppercase hover:text-white transition">Nouvelle simulation</button>
-                    </div>
-                    <div id="typewriter-text">Analyse en cours...</div>
-                </div>
-
-                <div id="booking-section" class="hidden opacity-0 transition-opacity duration-1000 mt-12 pt-12 border-t border-white/5">
-                    <div class="text-center mb-10">
-                        <h3 class="text-2xl font-black text-white uppercase italic tracking-tighter">S&eacute;curisez votre plan d'attaque avec Arnaud</h3>
-                        <p class="text-zinc-600 text-xs mt-3">L'analyse technique compl&egrave;te a &eacute;t&eacute; envoy&eacute;e &agrave; votre adresse email.</p>
-                    </div>
-                    <div id="my-cal-inline-audit-ia" class="rounded-3xl bg-white overflow-hidden shadow-2xl" style="width:100%;height:600px;overflow:scroll;"></div>
-                </div>
-            </div><!-- /step-results -->
-
-        </div><!-- /audit-shell -->
+        <ol class="moteur-etapes"><li><span><b>Demande re&ccedil;ue</b><small>Depuis votre site</small></span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></li><li><span><b>Fiche client remplie</b><small>Dans votre outil de suivi</small></span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></li><li><span><b>R&eacute;ponse pr&eacute;par&eacute;e</b><small>Par l'IA</small></span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></li><li><span><b>Relance programm&eacute;e</b><small>Dans votre messagerie</small></span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></li></ol>
+        <figcaption>Exemple</figcaption>
+    </figure>
     </div>
 </section>
-
-<hr class="section-divider">
 
 <!-- ================================================================
      VERTICALES (badges compacts)
      ================================================================ -->
-<section class="max-w-4xl mx-auto px-6 py-12 md:py-16 relative z-10">
-    <div class="text-center mb-8 reveal">
-        <p class="text-zinc-500 text-sm">On automatise d&eacute;j&agrave; ces m&eacute;tiers&nbsp;:</p>
+<section class="zone zone-metiers"><div class="cadre-page metiers">
+    <div class="reveal">
+        <p>Pour quels m&eacute;tiers</p>
     </div>
     <div class="vertical-badges reveal">
-        <div class="vertical-badge"><span>&#x1f527;</span> Artisan / BTP</div>
-        <div class="vertical-badge"><span>&#x1f37d;&#xfe0f;</span> Restaurant / H&ocirc;tellerie</div>
-        <div class="vertical-badge"><span>&#x1f4bc;</span> Cabinet / Conseil</div>
-        <div class="vertical-badge"><span>&#x1f6d2;</span> E-commerce</div>
-        <div class="vertical-badge"><span>&#x1f3cb;&#xfe0f;</span> Coach / Formation</div>
-        <div class="vertical-badge"><span>&#x1f3e0;</span> Immobilier</div>
+        <div class="vertical-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 005 5L10 21l-4-4 9.5-9.5z"/><path d="M14.5 6.5L18 3a4 4 0 013 5.5l-1.5 3"/></svg> Artisan / BTP</div>
+        <div class="vertical-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v8a3 3 0 01-3-3V3M7 11v10M4 3v5M10 3v5a3 3 0 01-3 3M17 21v-7M17 14c-2 0-3-2-3-5s1.500-6 3-6z"/></svg> Restaurant / H&ocirc;tellerie</div>
+        <div class="vertical-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.500"/><path d="M9 7V4h6v3M3 13h18"/></svg> Cabinet / Conseil</div>
+        <div class="vertical-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.500 11h10L20 7.500H6"/><circle cx="9" cy="19.500" r="1.300"/><circle cx="16.500" cy="19.500" r="1.300"/></svg> E-commerce</div>
+        <div class="vertical-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7v10M4 9.500v5M17 7v10M20 9.500v5M7 12h10"/></svg> Coach / Formation</div>
+        <div class="vertical-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg> Immobilier</div>
+    </div>
     </div>
 </section>
 
 <!-- ================================================================
      OFFRES
      ================================================================ -->
-<section class="max-w-5xl mx-auto px-6 py-16 md:py-24 relative z-10">
-    <div class="text-center mb-16 reveal">
-        <h2 class="text-xs mono tracking-[0.4em] text-zinc-600 uppercase mb-4">// Offres</h2>
-        <div class="text-3xl md:text-5xl font-black">
-            Deux formules, <span class="text-gradient">z&eacute;ro surprise</span>
+<section class="zone"><div class="cadre-page">
+    <div class="reveal">
+        <h2 class="oeil">// Offres</h2>
+        <div class="titre">
+            Deux formules, z&eacute;ro surprise
         </div>
-        <p class="text-zinc-500 text-sm mt-4 max-w-lg mx-auto">Tarif transparent. Pas d'abonnement cach&eacute;, pas de frais r&eacute;currents.</p>
+        <p class="sous">Pas d'abonnement cach&eacute;, pas de frais r&eacute;currents.</p>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 stagger">
+    <div class="offres stagger">
         <!-- Standard -->
         <div class="offer-card">
             <div class="offer-name">Standard</div>
-            <div class="offer-price">1 500 &euro;</div>
-            <div class="offer-from">&Agrave; partir de &mdash; selon complexit&eacute;</div>
+            <div class="offer-from">Sur devis</div>
             <ul class="offer-list">
                 <li>1 automatisation cibl&eacute;e</li>
                 <li>Sur vos outils existants</li>
                 <li>Formation &agrave; l'utilisation</li>
                 <li>Suivi post-livraison</li>
             </ul>
-            <a href="#audit" class="offer-cta offer-cta-outline">Faire mon audit gratuit</a>
         </div>
 
         <!-- Confort -->
         <div class="offer-card featured">
-            <div class="offer-name" style="color:var(--c1);">Confort</div>
-            <div class="offer-price">3 500 &euro;</div>
-            <div class="offer-from">&Agrave; partir de &mdash; selon complexit&eacute;</div>
+            <div class="offer-name">Confort</div>
+            <div class="offer-from">Sur devis</div>
             <ul class="offer-list">
                 <li>Architecture compl&egrave;te multi-outils</li>
                 <li>Orchestration de bout en bout</li>
@@ -1206,52 +361,51 @@
                 <span class="offer-timeline-step">Livraison</span>
                 <span class="offer-timeline-step">Check-in J+7</span>
             </div>
-            <a href="#audit" class="offer-cta offer-cta-grad" style="margin-top:20px;">Faire mon audit gratuit</a>
         </div>
     </div>
+</div>
 </section>
-
-<hr class="section-divider">
 
 <!-- ================================================================
      TEMOIGNAGES (dynamique depuis /api/temoignages)
      ================================================================ -->
-<section id="temoignages-section" class="max-w-5xl mx-auto px-6 py-16 md:py-24 relative z-10" style="display:none;">
-    <div class="text-center mb-16">
-        <h2 class="text-xs mono tracking-[0.4em] text-zinc-600 uppercase mb-4">// Retours clients</h2>
-        <div class="text-3xl md:text-5xl font-black">
-            Ce qu'ils en <span class="text-gradient">disent</span>
+<section id="temoignages-section" class="zone" style="display:none;"><div class="cadre-page">
+    <div>
+        <h2 class="oeil">// Retours clients</h2>
+        <div class="titre">
+            Ce qu'ils en disent
         </div>
     </div>
 
-    <div id="temoignages-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+    <div id="temoignages-grid">
         <!-- Rempli dynamiquement -->
+    </div>
     </div>
 </section>
 
 <!-- ================================================================
      FAQ
      ================================================================ -->
-<section class="max-w-3xl mx-auto px-6 py-16 md:py-24 relative z-10">
-    <div class="text-center mb-12 reveal">
-        <h2 class="text-xs mono tracking-[0.4em] text-zinc-600 uppercase mb-4">// Questions fr&eacute;quentes</h2>
-        <div class="text-3xl md:text-5xl font-black">
-            Vous h&eacute;sitez <span class="text-gradient">encore ?</span>
+<section class="zone"><div class="cadre-page faq">
+    <div class="faq-titre reveal">
+        <h2 class="oeil">// Questions fr&eacute;quentes</h2>
+        <div class="titre">
+            Vous h&eacute;sitez encore ?
         </div>
     </div>
 
     <div class="reveal">
         <div class="faq-item">
-            <button class="faq-question" onclick="toggleFaq(this)">
+            <button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
                 <h3>Combien de temps pour &ecirc;tre op&eacute;rationnel ?</h3>
                 <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
-                <div class="faq-answer-inner">Entre 1 et 3 semaines selon la complexit&eacute;. L'audit initial prend 60 secondes, le premier appel 30 minutes, et l'impl&eacute;mentation d&eacute;marre dans la foul&eacute;e.</div>
+                <div class="faq-answer-inner">Entre 1 et 3 semaines selon la complexit&eacute;. Le premier appel prend 30 minutes, et l'impl&eacute;mentation d&eacute;marre dans la foul&eacute;e.</div>
             </div>
         </div>
         <div class="faq-item">
-            <button class="faq-question" onclick="toggleFaq(this)">
+            <button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
                 <h3>Faut-il changer mes outils actuels ?</h3>
                 <span class="faq-icon">+</span>
             </button>
@@ -1260,7 +414,7 @@
             </div>
         </div>
         <div class="faq-item">
-            <button class="faq-question" onclick="toggleFaq(this)">
+            <button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
                 <h3>Je ne suis pas technique, c'est un probl&egrave;me ?</h3>
                 <span class="faq-icon">+</span>
             </button>
@@ -1269,25 +423,25 @@
             </div>
         </div>
         <div class="faq-item">
-            <button class="faq-question" onclick="toggleFaq(this)">
+            <button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
                 <h3>Qui fait la maintenance apr&egrave;s livraison ?</h3>
                 <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
-                <div class="faq-answer-inner">Le syst&egrave;me tourne en autonomie 24/7. Un check-in automatique &agrave; J+7 v&eacute;rifie que tout fonctionne. L'offre Confort inclut 30 jours de support d&eacute;di&eacute;.</div>
+                <div class="faq-answer-inner">Le syst&egrave;me tourne en autonomie. Un check-in automatique &agrave; J+7 v&eacute;rifie que tout fonctionne. L'offre Confort inclut 30 jours de support d&eacute;di&eacute;.</div>
             </div>
         </div>
         <div class="faq-item">
-            <button class="faq-question" onclick="toggleFaq(this)">
+            <button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
                 <h3>Et si &ccedil;a ne marche pas ?</h3>
                 <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
-                <div class="faq-answer-inner">L'audit gratuit identifie ce qui est r&eacute;ellement automatisable avant tout engagement. On ne propose que ce qui fonctionne techniquement dans votre contexte. Pas de promesse en l'air.</div>
+                <div class="faq-answer-inner">On identifie ce qui est r&eacute;ellement automatisable avant tout engagement. On ne propose que ce qui fonctionne techniquement dans votre contexte. Pas de promesse en l'air.</div>
             </div>
         </div>
         <div class="faq-item">
-            <button class="faq-question" onclick="toggleFaq(this)">
+            <button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
                 <h3>Et si mon activit&eacute; &eacute;volue ?</h3>
                 <span class="faq-icon">+</span>
             </button>
@@ -1296,45 +450,59 @@
             </div>
         </div>
     </div>
+</div>
+</section>
+
+<!-- ================================================================
+     CONTACT
+     ================================================================ -->
+<section class="final">
+    <div class="final-fond" aria-hidden="true"></div>
+    <div class="zone"><div class="cadre-page reveal">
+        <div class="titre">Une question, un projet ?</div>
+        <div class="contact">
+    <a href="mailto:contact@aia-automatisation.fr" class="hero-btn">M'écrire</a>
+    <span class="contact-adresse"><span>contact@aia-automatisation.fr</span><button type="button" data-copier="contact@aia-automatisation.fr" aria-live="polite" hidden>Copier l'adresse</button></span>
+</div>
+    </div></div>
 </section>
 
 <!-- ================================================================
      FOOTER
      ================================================================ -->
-<footer class="py-16 text-center border-t border-white/5">
-    <div class="flex items-center justify-center gap-3 mb-6">
-        <img src="aia-mark.png" alt="AIA" width="28" height="28" style="opacity:0.2;">
+<footer class="pied">
+    <div class="cadre-page">
+        <div class="pied-nom">
+            <img src="aia-mark.png" alt="AIA" width="36" height="36" loading="lazy">
+            <div>
+                <p>AIA Automatisation</p>
+                <p>Automatisation IA sur-mesure pour TPE et Freelances</p>
+            </div>
+        </div>
+        <a href="mailto:contact@aia-automatisation.fr">contact@aia-automatisation.fr</a>
+        <p>
+            &copy; 2026 AIA Automatisation &mdash;
+            <button onclick="toggleMentions()">Mentions l&eacute;gales</button>
+        </p>
     </div>
-
-    <p class="mono text-[10px] text-zinc-600 uppercase tracking-widest mb-2">AIA Automatisation</p>
-    <p class="text-zinc-700 text-xs mb-6">Automatisation IA sur-mesure pour TPE et Freelances</p>
-
-    <div class="flex items-center justify-center gap-6 mb-8">
-        <a href="mailto:contact@aia-automatisation.fr" class="text-zinc-600 text-xs hover:text-white transition">contact@aia-automatisation.fr</a>
-    </div>
-
-    <p class="text-zinc-800 text-[10px]">
-        &copy; 2026 AIA Automatisation &mdash;
-        <button onclick="toggleMentions()" class="text-zinc-700 hover:text-zinc-400 transition underline underline-offset-2">Mentions l&eacute;gales</button>
-    </p>
 </footer>
 
 <!-- ================================================================
      MENTIONS LEGALES MODAL
      ================================================================ -->
 <div id="mentions-modal" onclick="toggleMentions()">
-    <div style="background:#0c0c10;border:1px solid rgba(255,255,255,0.08);padding:40px;border-radius:28px;max-width:560px;width:100%;max-height:80vh;overflow-y:auto;" onclick="event.stopPropagation()">
-        <h2 class="text-2xl font-black uppercase italic mb-8">Mentions <span class="text-gradient">L&eacute;gales</span></h2>
-        <div class="text-sm text-zinc-500 leading-relaxed space-y-4">
+    <div class="mentions" onclick="event.stopPropagation()">
+        <h2>Mentions L&eacute;gales</h2>
+        <div>
             <div>
-                <p class="mono text-[10px] text-zinc-400 uppercase tracking-widest mb-2">&Eacute;diteur du site</p>
+                <p class="rubrique">&Eacute;diteur du site</p>
                 <p>AIA AUTOMATISATION / PLANCKE Arnaud<br>
                 1442 ROUTE du Steent'je, 59270 Bailleul, FRANCE<br>
                 SIRET : 101 903 342 00018</p>
                 <p class="mt-2">Contact : contact@aia-automatisation.fr</p>
             </div>
         </div>
-        <button onclick="toggleMentions()" class="mono text-[10px] text-zinc-600 uppercase tracking-widest mt-8 border-b border-zinc-800 pb-1">Fermer</button>
+        <button onclick="toggleMentions()" class="lien-btn">Fermer</button>
     </div>
 </div>
 
@@ -1342,20 +510,19 @@
      SCRIPTS
      ================================================================ -->
 <script>
-    // -- CAL.COM --
-    (function(C,A,L){let p=function(a,ar){a.q.push(ar)};let d=C.document;C.Cal=C.Cal||function(){let cal=C.Cal;let ar=arguments;if(!cal.loaded){cal.ns={};cal.q=cal.q||[];d.head.appendChild(d.createElement("script")).src=A;cal.loaded=true}if(ar[0]===L){const api=function(){p(api,arguments)};const namespace=ar[1];api.q=api.q||[];if(typeof namespace==="string"){cal.ns[namespace]=cal.ns[namespace]||api;p(cal.ns[namespace],ar);p(cal,["initNamespace",namespace])}else p(cal,ar);return}p(cal,ar)};})(window,"https://app.cal.eu/embed/embed.js","init");
-
-    // -- INTERSECTION OBSERVER --
+    // -- APPARITIONS --
+    // La classe js autorise les éléments masqués avant apparition : sans script, tout reste visible.
     const io = new IntersectionObserver((entries) => {
         entries.forEach(e => {
-            if (e.isIntersecting) e.target.classList.add('in-view');
-            else e.target.classList.remove('in-view');
+            if (e.isIntersecting) { e.target.classList.add('in-view'); io.unobserve(e.target); }
         });
-    }, { threshold: 0.2, rootMargin: '0px 0px -40px 0px' });
+    }, { rootMargin: '0px 0px -70px 0px' });
 
     document.addEventListener('DOMContentLoaded', () => {
-        document.querySelectorAll('.reveal, .stagger, .step-card').forEach(el => io.observe(el));
+        document.documentElement.classList.add('js');
+        document.querySelectorAll('.reveal, .stagger').forEach(el => io.observe(el));
         loadTemoignages();
+        habillage();
     });
 
     // -- TEMOIGNAGES (fetch dynamique) --
@@ -1392,25 +559,6 @@
         return d.innerHTML;
     }
 
-    // -- TOASTS --
-    function showToast(msg, type = 'info') {
-        const c = document.getElementById('toast-container');
-        const t = document.createElement('div');
-        t.className = `toast ${type === 'error' ? 'toast-error' : ''}`;
-        t.innerText = msg; c.appendChild(t);
-        setTimeout(() => t.classList.add('show'), 50);
-        setTimeout(() => { t.classList.remove('show'); setTimeout(() => t.remove(), 450); }, 4500);
-    }
-
-    // -- WORD COUNT --
-    function updateWordCount() {
-        const text = document.getElementById('frein').value.trim();
-        const words = text ? text.split(/\s+/).length : 0;
-        const el = document.getElementById('word-count');
-        el.innerText = `${words} / 15 mots`;
-        el.style.color = words >= 15 ? 'var(--c1)' : 'var(--c4)';
-    }
-
     // -- MENTIONS --
     function toggleMentions() {
         const m = document.getElementById('mentions-modal');
@@ -1420,167 +568,121 @@
     // -- FAQ --
     function toggleFaq(btn) {
         const item = btn.closest('.faq-item');
-        item.classList.toggle('open');
+        btn.setAttribute('aria-expanded', item.classList.toggle('open'));
     }
 
-    // -- CALCULATE LOCAL --
-    function calculateLocal() {
-        const tps      = parseFloat(document.getElementById('temps').value);
-        const frein    = document.getElementById('frein').value;
-        const words    = frein.trim().split(/\s+/).length;
-        const ambition = document.querySelector('input[name="ambition"]:checked');
-        const metier   = document.getElementById('metier').value;
-        if (!tps)       return showToast("Veuillez saisir le nombre d'heures.", "error");
-        if (words < 15) return showToast("D\u00e9crivez un peu plus cette t\u00e2che (min 15 mots).", "error");
-        if (!metier)    return showToast("Veuillez s\u00e9lectionner votre m\u00e9tier.", "error");
-        if (!ambition)  return showToast("Veuillez s\u00e9lectionner votre ambition.", "error");
 
-        const gainSem = Math.round(tps * 60);
-        const gainAn  = Math.round(gainSem * 48);
-        countUp('local-gain-semaine', gainSem, ' \u20ac');
-        countUpWhite('local-gain', gainAn, ' \u20ac');
-        document.getElementById('step1').classList.add('hidden');
-        document.getElementById('step2').classList.remove('hidden');
-        window.location.hash = 'audit';
-        if (window.umami) umami.track('diagnostic-lance', { metier });
-    }
+    // -- HABILLAGE : logo vivant, réseau, moteur, halos. Rien ici ne porte de contenu. --
+    function habillage() {
+        const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const $ = id => document.getElementById(id);
 
-    function countUp(id, target, suffix) {
-        const el = document.getElementById(id);
-        if (!el) return;
-        const start = performance.now(), dur = 900;
-        function step(ts) {
-            const p = Math.min((ts - start) / dur, 1);
-            const ease = 1 - Math.pow(1 - p, 3);
-            el.innerText = Math.round(ease * target).toLocaleString('fr-FR') + suffix;
-            if (p < 1) requestAnimationFrame(step);
+        // halo des offres
+        document.querySelectorAll('.offer-card').forEach(c => c.addEventListener('pointermove', e => {
+            const r = c.getBoundingClientRect();
+            c.style.setProperty('--x', (e.clientX - r.left) + 'px');
+            c.style.setProperty('--y', (e.clientY - r.top) + 'px');
+        }));
+
+        // hors écran : animations en pause
+        const vues = new Map();
+        const vigie = new IntersectionObserver(es => es.forEach(e => {
+            e.target.classList.toggle('hors', !e.isIntersecting);
+            const f = vues.get(e.target); if (f) f(e.isIntersecting);
+        }));
+        const surveille = (el, f) => { if (!el) return; vues.set(el, f); vigie.observe(el); };
+
+        // moteur : les étapes s'enchaînent
+        const moteur = $('moteur'), etapes = [...moteur.querySelectorAll('.moteur-etapes li')];
+        let k = 0, minuteur = 0;
+        function tic() {
+            if (k === etapes.length) { k = 0; etapes.forEach(e => e.classList.remove('faite', 'vive')); minuteur = setTimeout(tic, 700); return; }
+            etapes.forEach(e => e.classList.remove('vive'));
+            const cur = etapes[k++];
+            cur.classList.add('vive');
+            minuteur = setTimeout(() => { cur.classList.add('faite'); minuteur = setTimeout(tic, k === etapes.length ? 3200 : 500); }, 650);
         }
-        requestAnimationFrame(step);
-    }
+        surveille(moteur, vu => {
+            clearTimeout(minuteur);
+            if (vu && !calme) { moteur.classList.add('joue'); tic(); }
+        });
+        surveille(document.querySelector('.final'));
 
-    function countUpWhite(id, target, suffix) {
-        const el = document.getElementById(id);
-        if (!el) return;
-        el.style.webkitTextFillColor = 'white';
-        el.style.backgroundClip = 'unset';
-        const start = performance.now(), dur = 900;
-        function step(ts) {
-            const p = Math.min((ts - start) / dur, 1);
-            const ease = 1 - Math.pow(1 - p, 3);
-            el.innerText = Math.round(ease * target).toLocaleString('fr-FR') + suffix;
-            if (p < 1) requestAnimationFrame(step);
-        }
-        requestAnimationFrame(step);
-    }
-
-    // -- TRACKING ORIGINE PROSPECTION --
-    // Capture les param\u00e8tres URL (pf, utm_*) au chargement de la page
-    // et les persiste en sessionStorage. Permet \u00e0 AIA de relier le lead cr\u00e9\u00e9
-    // au prospect froid d'origine (kanban Prospection AIA) et de mesurer
-    // l'efficacit\u00e9 par canal d'outreach.
-    (function captureTracking() {
-        try {
-            const params = new URLSearchParams(window.location.search);
-            const trackingKeys = ['pf', 'utm_source', 'utm_medium', 'utm_campaign'];
-            const tracking = {};
-            for (const k of trackingKeys) {
-                const v = params.get(k);
-                if (v) tracking[k] = v;
-            }
-            if (Object.keys(tracking).length > 0) {
-                sessionStorage.setItem('aia_tracking', JSON.stringify(tracking));
-            }
-        } catch (e) {
-            console.warn('[AIA tracking] capture failed:', e);
-        }
-    })();
-
-    function getTracking() {
-        try {
-            const raw = sessionStorage.getItem('aia_tracking');
-            return raw ? JSON.parse(raw) : {};
-        } catch {
-            return {};
-        }
-    }
-
-    // -- SEND TO N8N --
-    async function sendToN8N() {
-        const btn   = document.getElementById('finalSubmit');
-        const email = document.getElementById('email').value;
-        if (!email.includes('@')) return showToast("Email valide requis.", "error");
-
-        btn.disabled = true;
-        btn.innerText = "L'AGENT G\u00c9N\u00c8RE VOTRE AUDIT...";
-
-        const outilsCoches = [...document.querySelectorAll('.outil-check:checked')].map(cb => cb.value);
-        const ambition = document.querySelector('input[name="ambition"]:checked')?.value || '';
-        const tracking = getTracking();
-
-        try {
-            const res = await fetch('https://n8n.aia-automatisation.fr/webhook/simulation-roi', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({
-                    email,
-                    temps:     document.getElementById('temps').value,
-                    frein:     document.getElementById('frein').value,
-                    profil:    document.getElementById('profil').value,
-                    equipe:    document.getElementById('equipe').value,
-                    metier:    document.getElementById('metier').value,
-                    outils:    outilsCoches.join(', ') || 'Non pr\u00e9cis\u00e9s',
-                    nb_outils: outilsCoches.length,
-                    ambition,
-                    objectif:  'Optimisation de rentabilit\u00e9',
-                    // Tracking origine prospection (transmis par AIA outreach)
-                    ...tracking
-                })
+        // réseau du haut de page : il converge vers la capsule, qui s'allume à chaque arrivée
+        const hero = document.querySelector('.hero-outer'), noyau = $('noyau'), cv = $('reseau'), ctx = cv.getContext('2d');
+        if (!ctx) return;
+        const G = 48, t0 = performance.now(), arrives = new Set();
+        let W = 0, H = 0, cx = 0, cy = 0, chem = [], visible = false, boucle = 0, dernier = 0;
+        function taille() {
+            const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2), n = noyau.getBoundingClientRect();
+            W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+            cx = n.left - r.left + n.width / 2; cy = n.top - r.top + n.height * (118 / 220);
+            const c = Math.ceil(W / G) + 2, l = Math.ceil(H / G) + 2;
+            const plans = [
+                [[-c, -4], [-7, -4], [-7, -2], [-2, -2], [-2, -1]], [[-5, -l], [-5, -5], [-3, -5], [-3, -2], [-1, -2]],
+                [[c, -4], [7, -4], [7, -2], [2, -2], [2, -1]], [[5, -l], [5, -5], [3, -5], [3, -2], [1, -2]],
+                [[c, 4], [7, 4], [7, 2], [2, 2], [2, 1]], [[5, l], [5, 5], [3, 5], [3, 2], [1, 2]],
+                [[-c, 4], [-7, 4], [-7, 2], [-2, 2], [-2, 1]], [[-5, l], [-5, 5], [-3, 5], [-3, 2], [-1, 2]],
+                [[c, 0], [8, 0], [8, -1], [2, -1]], [[c, 8], [10, 8], [10, 4], [6, 4], [6, 1], [2, 1]]
+            ];
+            chem = plans.map((p, i) => {
+                const pts = p.map(([a, b]) => ({ x: cx + a * G, y: cy + b * G })), seg = [];
+                let L = 0;
+                for (let j = 0; j < pts.length - 1; j++) { const lg = Math.hypot(pts[j + 1].x - pts[j].x, pts[j + 1].y - pts[j].y); seg.push({ a: pts[j], b: pts[j + 1], d: L, l: lg }); L += lg; }
+                return { pts, seg, L, c: i % 2 ? '147,79,254' : '65,121,242', ph: (i / plans.length + (i % 3) * .11) % 1 };
             });
-            if (!res.ok) throw new Error();
-            const result = await res.json();
-
-            document.getElementById('res-gain').innerText = result.gain.toLocaleString('fr-FR') + ' \u20ac';
-            document.getElementById('res-heures').innerText         = result.heures + ' h';
-            document.getElementById('res-rentabilisation').innerText = result.rentabilisation + ' jours';
-
-            document.getElementById('step2').classList.add('hidden');
-            document.getElementById('step-results').classList.remove('hidden');
-            typeWriter(result.analyse, email);
-            if (window.umami) umami.track('diagnostic-complet');
-
-        } catch(e) {
-            showToast("Votre demande n'a pas pu \u00eatre trait\u00e9e. V\u00e9rifiez le contenu de votre description.", "error");
-            btn.disabled  = false;
-            btn.innerText = "Modifier ma description \u2192";
         }
-    }
-
-    // -- TYPEWRITER --
-    function typeWriter(text, email) {
-        const c = document.getElementById('typewriter-text');
-        c.innerHTML = ''; let i = 0;
-        function type() {
-            if (i < text.length) {
-                c.innerHTML += text.charAt(i) === '\n' ? '<br>' : text.charAt(i);
-                i++; setTimeout(type, 8);
-            } else { showBooking(email); }
+        function point(c, d) {
+            d = Math.max(0, Math.min(c.L, d));
+            for (const s of c.seg) if (d <= s.d + s.l) { const u = (d - s.d) / (s.l || 1); return { x: s.a.x + (s.b.x - s.a.x) * u, y: s.a.y + (s.b.y - s.a.y) * u }; }
+            return c.pts[c.pts.length - 1];
         }
-        type();
-    }
-
-    // -- SHOW BOOKING --
-    function showBooking(email) {
-        const b = document.getElementById('booking-section');
-        b.classList.remove('hidden');
-        setTimeout(() => { b.style.opacity = '1'; }, 100);
-        Cal("init", "audit-ia", { origin: "https://app.cal.eu" });
-        Cal("inline", {
-            elementOrSelector: "#my-cal-inline-audit-ia",
-            calLink: "aia-automatisation/audit-ia",
-            layout: "month_view",
-            config: { email }
+        function flash(t) {
+            if (t - dernier < 700) return;
+            dernier = t; noyau.classList.remove('flash'); void noyau.offsetWidth; noyau.classList.add('flash');
+        }
+        function dessine(t) {
+            const p = ((t - t0) % 12000) / 12000;
+            ctx.clearRect(0, 0, W, H);
+            ctx.strokeStyle = 'rgba(220,228,240,.045)'; ctx.lineWidth = 1; ctx.beginPath();
+            for (let x = ((cx % G) + G) % G; x < W; x += G) { ctx.moveTo(Math.round(x) + .5, 0); ctx.lineTo(Math.round(x) + .5, H); }
+            for (let y = ((cy % G) + G) % G; y < H; y += G) { ctx.moveTo(0, Math.round(y) + .5); ctx.lineTo(W, Math.round(y) + .5); }
+            ctx.stroke();
+            ctx.strokeStyle = 'rgba(226,232,240,.07)';
+            chem.forEach(c => { ctx.beginPath(); c.pts.forEach((q, i) => i ? ctx.lineTo(q.x + .5, q.y + .5) : ctx.moveTo(q.x + .5, q.y + .5)); ctx.stroke(); });
+            chem.forEach((c, i) => {
+                const q = (p + c.ph) % 1, tete = q * (c.L + 80), queue = tete - 120, env = Math.min(1, q / .14) * Math.min(1, (1 - q) / .18);
+                if (tete >= c.L && !arrives.has(i)) { arrives.add(i); if (!calme) flash(t); } else if (tete < c.L * .5) arrives.delete(i);
+                if (env <= 0) return;
+                const a = point(c, queue), b = point(c, tete), g = ctx.createLinearGradient(a.x, a.y, b.x, b.y);
+                g.addColorStop(0, `rgba(${c.c},0)`); g.addColorStop(1, `rgba(${c.c},${.9 * env})`);
+                ctx.strokeStyle = g; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(a.x, a.y);
+                c.seg.forEach(s => { if (s.d + s.l > queue && s.d + s.l < tete) ctx.lineTo(s.b.x, s.b.y); });
+                ctx.lineTo(b.x, b.y); ctx.stroke();
+                if (tete <= c.L) {
+                    const h = ctx.createRadialGradient(b.x, b.y, 0, b.x, b.y, 10);
+                    h.addColorStop(0, `rgba(235,240,255,${env})`); h.addColorStop(.3, `rgba(${c.c},${.6 * env})`); h.addColorStop(1, `rgba(${c.c},0)`);
+                    ctx.fillStyle = h; ctx.beginPath(); ctx.arc(b.x, b.y, 10, 0, 7); ctx.fill();
+                }
+            });
+            // fondu vers les bords et sous le texte
+            ctx.globalCompositeOperation = 'destination-in';
+            const v = ctx.createRadialGradient(cx, cy, Math.min(W, H) * .25, cx, cy, Math.max(W, H) * .85);
+            v.addColorStop(0, '#000'); v.addColorStop(1, 'rgba(0,0,0,.06)');
+            ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
+            ctx.globalCompositeOperation = 'source-over';
+        }
+        function image(t) { if (!visible) { boucle = 0; return; } dessine(t); boucle = requestAnimationFrame(image); }
+        new ResizeObserver(() => { taille(); dessine(performance.now()); }).observe(cv);
+        taille();
+        surveille(hero, vu => { visible = vu && !calme; if (visible && !boucle) boucle = requestAnimationFrame(image); });
+        if (!calme && matchMedia('(hover: hover)').matches) hero.addEventListener('pointermove', e => {
+            const r = noyau.getBoundingClientRect();
+            noyau.style.setProperty('--ry', ((e.clientX - r.left) / r.width - .5) * 12 + 'deg');
+            noyau.style.setProperty('--rx', (.5 - (e.clientY - r.top) / r.height) * 10 + 'deg');
         });
     }
 </script>
+<script defer src="aia-contact.js"></script>
 </body>
 </html>

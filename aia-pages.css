@@ -1,0 +1,81 @@
+/* AIA — pages secteurs et blog : habillage posé sur les classes déjà en place */
+:root{--gold:#A9B8FF;--cyan:#F4F5F8;--text:var(--ink);--text-muted:var(--mute)}
+body{line-height:1.6}
+body::before{content:"";position:absolute;inset:0 0 auto;height:560px;z-index:-1;pointer-events:none;
+  background:radial-gradient(60% 100% at 78% 0%,rgba(74,63,245,.2),transparent 70%)}
+.accent{color:var(--clair)}
+.marque .accent{color:#8F86FF;margin-left:-10px}
+.accent-bg{border-radius:12px;font-weight:600}
+h1,h2,h3{font-family:var(--titre);letter-spacing:-.02em;word-spacing:.05em;text-wrap:balance}
+h3{letter-spacing:-.01em}
+header.entete{padding-block:13px}
+h1.font-black,h2.font-black,.container h1{font-weight:600;color:var(--ink)}
+h1{line-height:1.08!important}
+section h1 .accent{color:transparent;background:linear-gradient(100deg,#8FB2FF,#9A8FFF 60%,#C29BFF);-webkit-background-clip:text;background-clip:text}
+.font-black{font-weight:600;font-family:var(--titre);letter-spacing:-.015em}
+.mono.font-black{font-family:var(--mono);font-weight:500}
+.text-neutral-400{color:var(--mute)}.text-neutral-500{color:var(--dim)}.text-neutral-300{color:#C5C9D4}
+.border-neutral-800{border-color:var(--line)}
+.text-neutral-400.hover\:text-white:hover,.text-neutral-500 a:hover{color:#fff}
+.tracking-widest{letter-spacing:.08em}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;transition:border-color .3s,transform .35s var(--e),background .3s}
+a.card{color:inherit;text-decoration:none}
+a.card:hover{border-color:rgba(147,160,255,.45);background:#161A23;transform:translateY(-2px)}
+.card>.text-3xl{filter:grayscale(1) brightness(1.25);opacity:.85}
+.card strong{font-weight:600}
+.border-yellow-500{border:1px solid rgba(147,160,255,.28);border-radius:18px;background:radial-gradient(90% 160% at 0 0,rgba(65,121,242,.2),transparent 60%),var(--card)}
+details.card summary{list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:600}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:"+";color:var(--clair);font-weight:400;transition:transform .3s var(--e)}
+details.card[open] summary::after{transform:rotate(45deg)}
+
+/* articles */
+article{line-height:1.72}
+article h2{font-size:1.75rem;font-weight:600;line-height:1.2;margin:3rem 0 1rem;color:var(--ink)}
+article h3{font-size:1.25rem;font-weight:600;line-height:1.3;margin:2rem 0 .75rem;color:#C9D2FF}
+article p{margin-bottom:1.25rem;color:#C9CDD8}
+article p.text-xl{color:var(--ink)}
+article ul{margin-bottom:1.25rem;padding-left:1.4rem}article ul li{margin-bottom:.5rem;color:#C9CDD8;list-style:disc}
+article ol{margin-bottom:1.25rem;padding-left:1.4rem}article ol li{margin-bottom:.5rem;color:#C9CDD8;list-style:decimal}
+article li::marker{color:#8F86FF}
+article strong{color:#fff;font-weight:600}
+article strong.accent{color:var(--clair)}
+article a:not(.hero-btn){color:var(--clair);text-decoration:underline;text-underline-offset:3px}
+article .hero-btn{color:#fff}
+article table{width:100%;margin:1.5rem 0;border-collapse:collapse;font-size:.95rem}
+article th,article td{padding:.75rem;border:1px solid var(--line);text-align:left;vertical-align:top}
+article th{background:var(--card);color:var(--clair);font-weight:600}
+
+article .card h2{margin:0 0 .9rem}
+.card .contact{margin-top:20px}
+
+/* article coach sportif (gabarit propre) */
+.container{max-width:760px;margin:0 auto;padding:60px 24px 80px}
+.container h1{font-size:clamp(30px,4.6vw,48px);margin:0 0 20px}
+.meta{color:var(--mute);font-size:14px;margin-bottom:40px}
+blockquote{margin:30px 0;padding:18px 24px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:#C9CDD8}
+.cta-box{margin:40px 0;padding:32px 24px;border-radius:22px;text-align:center;border:1px solid rgba(147,160,255,.3);
+  background:radial-gradient(90% 130% at 100% 0,rgba(147,79,254,.2),transparent 60%),radial-gradient(90% 130% at 0 100%,rgba(65,121,242,.18),transparent 60%),var(--card)}
+.cta-box p{text-wrap:balance}
+.cta-box h3{font-size:22px;margin:0 0 12px;color:var(--ink)}
+.text-center .contact,.cta-box .contact{justify-content:center}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:20px 0;font:400 14px/1.7 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;color:#D5DAE8}
+nav.entete{padding:14px 24px}
+nav.entete .marque{font:500 15px/1.3 var(--texte);color:var(--mute)}
+nav.entete .marque:hover{color:#fff}
+body>footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;line-height:1.8}
+body>footer a{color:var(--mute)}
+.container+footer,footer.simple{padding:30px 24px;text-align:center}
+
+@media(max-width:640px){
+  .entete .max-w-6xl{flex-wrap:wrap;gap:12px}
+  .entete nav{display:flex;align-items:center;gap:16px;width:100%;margin:0}
+  .entete nav>*{margin:0!important}
+  .entete nav .accent-bg{margin-left:auto!important;padding:9px 14px}
+  .text-5xl{font-size:2.35rem}
+  .py-20{padding-top:3.5rem;padding-bottom:3.5rem}.py-16{padding-top:3rem;padding-bottom:3rem}
+  article table{font-size:.85rem}article th,article td{padding:.5rem;overflow-wrap:break-word}article table{font-size:.8rem}
+  .text-center .contact,.cta-box .contact{flex-direction:column}
+  .text-center .contact-adresse,.cta-box .contact-adresse{justify-items:center}
+}
